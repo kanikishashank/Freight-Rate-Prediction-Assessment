@@ -1,0 +1,1 @@
+catboost>=1.2,<2\nmatplotlib>=3.8,<4\nnumpy>=1.26,<3\npandas>=2.0,<3\nscikit-learn>=1.4,<2\n
