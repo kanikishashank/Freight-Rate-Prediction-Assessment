@@ -1,0 +1,32 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Freight Rate Scorer",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/score.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--predictions",
+                "${workspaceFolder}/validation_predictions.csv",
+                "--december-predictions",
+                "${workspaceFolder}/data/december_chart_inputs.csv"
+            ]
+        },
+        {
+            "name": "Train Freight Rate Model",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/train_predict.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--data-dir",
+                "${workspaceFolder}/data",
+                "--output",
+                "${workspaceFolder}/validation_predictions.csv"
+            ]
+        }
+    ]
+}
