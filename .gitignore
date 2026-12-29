@@ -2,3 +2,11 @@ __pycache__/
 *.py[cod]
 .catboost_info/
 .DS_Store
+
+# Private assessment inputs and generated candidate outputs
+data/train_test.csv
+data/validation.csv
+data/validation_predictions_template.csv
+data/validation-predictions-template.csv
+validation_predictions.csv
+scorer_results/
